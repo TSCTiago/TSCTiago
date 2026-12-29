@@ -1,63 +1,51 @@
 <div align="center">
-  <h1>👋 Olá, eu sou o Tiago Carvalho</h1>
-  <p>💻 Fullstack Developer | React • NestJS • APIs • UX</p>
-</div>
 
----
+# Tiago Carvalho
 
-## 🚀 Tech Stack
+**Desenvolvedor Full Stack · React, React Native e Node.js**
 
-<div align="center">
+Desenvolvo produtos web e mobile, da interface à API e ao banco de dados.<br>
+📍 Parnaíba, Piauí
 
-<img height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-<img height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg">
-<img height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-<img height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nestjs/nestjs-original.svg">
-<img height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-<img height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
-<img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
-<img height="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
+<a href="https://www.linkedin.com/in/tiago-silva-carvalho-2b6244223/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
+<a href="mailto:tiagosilvacarvalho7@gmail.com"><img alt="E-mail" src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
+<a href="https://www.instagram.com/tiago_s010/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"></a>
 
 </div>
 
----
+## Onde eu atuo
 
-## 📊 GitHub Stats
+| Área | O que faço | Tecnologias |
+| :--- | :--- | :--- |
+| **Plataformas SaaS** | Telas, regras de negócio e APIs de sistemas em produção | React, TypeScript, Django, NestJS |
+| **Mercado financeiro** | Área do cliente, painéis administrativos e APIs para investimentos | React, NestJS, PostgreSQL, Go |
+| **Educação** | Sistemas de gestão e inscrições on-line | Next.js, React, Fastify, Supabase |
+| **Mobile** | Apps para Android, iOS e web com uma só base de código | React Native, Expo, SQLite |
+| **Sites e landing pages** | Páginas responsivas para empresas e profissionais | React, Vite, Tailwind CSS |
 
-<div align="center">
-  <a href="https://github.com/TSCTiago">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=TSCTiago&show_icons=true&theme=tokyonight&hide_border=true"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=TSCTiago&layout=compact&langs_count=7&theme=tokyonight&hide_border=true"/>
-  </a>
-</div>
+## Tecnologias
 
----
+**Front-end e mobile**
 
-## 🌐 Conecte-se comigo
+<img alt="TypeScript, JavaScript, React, Next.js, Vite, Tailwind CSS, Styled Components, Material UI" src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vite,tailwind,styledcomponents,materialui">
 
-<div align="center">
+**Back-end**
 
-<a href="https://www.linkedin.com/in/tiago-silva-carvalho-2b6244223/" target="_blank">
-  <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-</a>
+<img alt="Node.js, NestJS, Express, Python, Django, Go, Prisma" src="https://skillicons.dev/icons?i=nodejs,nestjs,express,python,django,go,prisma">
 
-<a href="https://www.instagram.com/tiago_s010/" target="_blank">
-  <img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white">
-</a>
+**Dados, infraestrutura e ferramentas**
 
-<a href="mailto:tiagosilvacarvalho7@gmail.com">
-  <img src="https://img.shields.io/badge/-Gmail-%23EA4335?style=for-the-badge&logo=gmail&logoColor=white">
-</a>
+<img alt="PostgreSQL, SQLite, Supabase, Docker, AWS, Vercel, GitHub Actions, Git" src="https://skillicons.dev/icons?i=postgres,sqlite,supabase,docker,aws,vercel,githubactions,git">
 
-</div>
-
----
-
-## 🐍 GitHub Snake
+## Atividade no GitHub
 
 <div align="center">
-  
-![snake animation](https://github.com/TSCTiago/TSCTiago/blob/output/github-snake-dark.svg)
+
+<img alt="Sequência de contribuições" src="https://streak-stats.demolab.com?user=TSCTiago&theme=tokyonight&hide_border=true&locale=pt_BR">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TSCTiago/TSCTiago/output/github-snake-dark.svg">
+  <img alt="Cobrinha percorrendo o gráfico de contribuições" src="https://raw.githubusercontent.com/TSCTiago/TSCTiago/output/github-snake.svg">
+</picture>
 
 </div>
